@@ -11,7 +11,7 @@ it in active window.
 
 ## Requirements ##
 
-rofi, bash, xsel, xdotool
+rofi or dmenu, bash, xsel, xdotool
 
 ## Installation ##
 
